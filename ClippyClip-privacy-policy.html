@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="How A-coding handles information when you use ClippyClip, including local editing, cloud AI inference, advertising, retention, and privacy choices.">
+  <title>ClippyClip Privacy Policy | A-coding</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #0a0a0b;
+      --surface: #141416;
+      --text: #fafaf9;
+      --muted: #b5b5bc;
+      --gold: #d8be84;
+      --border: #303035;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1.5rem; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.75 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { width: min(100% - 2.5rem, 900px); margin: 0 auto; padding: 3.5rem 0; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 2rem; }
+    .brand { margin: 0; color: var(--gold); font-weight: 700; letter-spacing: .08em; }
+    h1 { font-size: clamp(2.3rem, 7vw, 3.7rem); line-height: 1.15; margin: .7rem 0 1rem; }
+    h2 { font-size: 1.5rem; line-height: 1.4; margin: 2.5rem 0 .7rem; }
+    h3 { font-size: 1.1rem; margin: 1.4rem 0 .4rem; }
+    p { margin: .7rem 0; }
+    a { color: var(--gold); text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
+    li { margin: .45rem 0; }
+    .meta, .muted { color: var(--muted); }
+    .summary, nav {
+      padding: 1.3rem 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin: 1.8rem 0;
+    }
+    .summary h2, nav h2 { margin: 0 0 .5rem; font-size: 1.15rem; }
+    nav ol { columns: 2; column-gap: 2rem; padding-left: 1.4rem; margin-bottom: 0; }
+    nav li { break-inside: avoid; }
+    .table-wrap { overflow-x: auto; margin: 1rem 0; }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { border: 1px solid var(--border); text-align: left; vertical-align: top; padding: .8rem; }
+    th { background: var(--surface); color: var(--gold); }
+    footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+    .skip-link { position: absolute; left: 1rem; top: -8rem; padding: .5rem 1rem; background: var(--surface); }
+    .skip-link:focus { top: 1rem; }
+    @media (max-width: 560px) {
+      main { width: min(100% - 2rem, 900px); padding-top: 2.5rem; }
+      nav ol { columns: 1; }
+      .summary, nav { padding: 1rem; }
+    }
+    @media print {
+      :root { color-scheme: light; --background: #fff; --surface: #f5f5f5; --text: #111; --muted: #444; --gold: #624800; --border: #bbb; }
+      main { width: 100%; padding: 0; }
+      nav, .skip-link { display: none; }
+      h2, h3 { break-after: avoid; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#policy">Skip to privacy policy</a>
+  <main id="policy">
+    <header>
+      <p class="brand">CLIPPYCLIP · A-CODING</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: <time datetime="2026-11-29">29 November 2026</time><br>
+        Last updated: <time datetime="2026-11-29">29 November 2026</time></p>
+      <p>This Privacy Policy explains how <strong>A-coding</strong> (“we,” “us,” or “our”)
+        handles information when you use the ClippyClip Android application and its
+        related Clippy Cloud processing and credit services (together, the “Service”).</p>
+      <p>Privacy contact: <a href="mailto:a.codingorg@gmail.com">a.codingorg@gmail.com</a>.</p>
+    </header>
+
+    <aside class="summary" aria-labelledby="summary-title">
+      <h2 id="summary-title">The short version</h2>
+      <ul>
+        <li>You select videos from your device. Video cutting, reframing, caption rendering,
+          and clip export are performed locally.</li>
+        <li><strong>The Service is not entirely offline.</strong> Cloud processing is the
+          default: extracted audio is uploaded for transcription, and transcript text,
+          timestamps, and editing instructions are processed by external AI inference services.</li>
+        <li>The app uses Google AdMob. Advertising services may process identifiers,
+          IP addresses, device information, and ad interactions.</li>
+        <li>Local projects and server-side wallet records have different retention rules.
+          Deleting a project or uninstalling the app does not automatically erase every server record.</li>
+        <li>You can change supported processing settings, manage applicable advertising
+          choices, delete local projects, and contact us about privacy requests.</li>
+      </ul>
+    </aside>
+
+    <nav aria-labelledby="contents-title">
+      <h2 id="contents-title">Contents</h2>
+      <ol>
+        <li><a href="#scope">Scope and responsibility</a></li>
+        <li><a href="#information">Information handled</a></li>
+        <li><a href="#inference">Cloud processing and AI inference</a></li>
+        <li><a href="#purposes">How information is used</a></li>
+        <li><a href="#ads">Advertising and rewarded credits</a></li>
+        <li><a href="#sharing">Disclosures and service providers</a></li>
+        <li><a href="#permissions">Device permissions</a></li>
+        <li><a href="#retention">Storage and retention</a></li>
+        <li><a href="#choices">Your choices and deletion</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#international">International processing</a></li>
+        <li><a href="#rights">Regional rights and legal grounds</a></li>
+        <li><a href="#children">Children and other people's information</a></li>
+        <li><a href="#changes">Changes and contact</a></li>
+      </ol>
+    </nav>
+
+    <section id="scope">
+      <h2>1. Scope and responsibility</h2>
+      <p>A-coding is responsible for the processing it determines for ClippyClip and
+        Clippy Cloud. The app does not require a conventional sign-in account, name,
+        or email address to create clips. However, the cloud service uses an
+        installation-related identifier and credential to associate processing jobs,
+        credits, and verified rewards with an installation. These records are
+        pseudonymous, not necessarily anonymous.</p>
+      <p>This policy covers our Service. Other applications that receive an exported
+        clip, external websites, advertising services, and providers you access with
+        your own credentials may also have their own privacy notices and terms.</p>
+    </section>
+
+    <section id="information">
+      <h2>2. Information handled</h2>
+      <div class="table-wrap" role="region" aria-label="Information categories" tabindex="0">
+        <table>
+          <thead>
+            <tr><th scope="col">Category</th><th scope="col">Examples and handling</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Selected media and local projects</th>
+              <td>Videos you select, device media references, file names, duration,
+                project settings, clip boundaries, previews, exported clips,
+                transcripts, and captions. Original video editing and rendering
+                occur on your device; derived audio and text may be uploaded as
+                explained below.</td>
+            </tr>
+            <tr>
+              <th scope="row">Processing content</th>
+              <td>Extracted audio, spoken words, word-level timestamps, theme
+                selections, custom instructions, generated titles or captions,
+                analysis results, and related processing metadata.</td>
+            </tr>
+            <tr>
+              <th scope="row">Installation and network information</th>
+              <td>A service-generated installation identifier and credential,
+                IP address, request times, job and upload identifiers, content
+                digests, processing status, and errors. IP addresses are also
+                used to enforce shared-network usage and abuse limits.</td>
+            </tr>
+            <tr>
+              <th scope="row">Credits and rewards</th>
+              <td>Credit balances, free-credit usage, processing reservations,
+                debits, refunds, ad reward challenges, verification results,
+                and transaction identifiers.</td>
+            </tr>
+            <tr>
+              <th scope="row">Advertising and SDK information</th>
+              <td>Depending on the service, device, region, and your choices:
+                advertising or other device identifiers, IP-derived approximate
+                location, device/app information, ad impressions and interactions,
+                diagnostic information, and consent choices.</td>
+            </tr>
+            <tr>
+              <th scope="row">Optional provider credentials</th>
+              <td>If you use a bring-your-own-key feature, the API key you supply
+                is stored locally using the app's protected credential storage and
+                sent to the selected inference service to authenticate requests.
+                The normal direct-provider workflow does not require sending that
+                key to Clippy Cloud.</td>
+            </tr>
+            <tr>
+              <th scope="row">Support communications</th>
+              <td>Your email address, message, and any information or attachments
+                you choose to send us. Avoid sending private media, passwords,
+                API keys, or installation credentials unless a secure, specifically
+                agreed process requires it.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The app does not need microphone recording, contacts, or precise device
+        location permission for its normal gallery-editing workflow. Advertising
+        services can infer approximate location from an IP address without precise
+        location permission.</p>
+    </section>
+
+    <section id="inference">
+      <h2>3. Cloud processing and AI inference</h2>
+      <h3>What “inference” means</h3>
+      <p><strong>AI inference</strong> means using an existing machine-learning model
+        to process an input and produce an output. In ClippyClip, this includes
+        converting speech to text, identifying candidate highlights, and suggesting
+        captions or titles. “Inference” describes the processing operation; it does
+        not mean that processing necessarily happens on your device.</p>
+      <h3>The default Cloud workflow</h3>
+      <ol>
+        <li>You select a video and start a processing job.</li>
+        <li>The app prepares an audio track on your device and sends that audio to
+          Clippy Cloud for transcription using a third-party inference provider.</li>
+        <li>Transcript text, word timings, relevant job information, and your selected
+          or custom instructions are sent to third-party inference services for
+          highlight analysis and text generation.</li>
+        <li>The app receives the results and cuts, reframes, captions, and exports
+          the selected video locally.</li>
+      </ol>
+      <p>The standard Cloud workflow uploads derived audio and text, rather than
+        uploading your original full video for remote rendering. Video frames may
+        be analyzed locally for face-follow reframing or existing-caption detection.
+        That local face analysis is used to position the crop, not to identify who
+        a person is or build a face-recognition account.</p>
+      <h3>Optional bring-your-own-key processing</h3>
+      <p>If you select a supported external provider in Settings and supply your own
+        API key, audio and/or transcript data are sent directly to that selected
+        inference service for the requested operation. Its account terms, charges,
+        privacy practices, and retention settings can apply. Changing the provider
+        does not make the selected operation offline.</p>
+      <h3>Sensitive content and provider practices</h3>
+      <p>Audio, transcripts, and custom instructions may contain personal or sensitive
+        information. Submit only content you are entitled to process. Avoid uploading
+        confidential material unless you have assessed the applicable privacy risks
+        and permissions.</p>
+      <p>External inference services have their own technical processing, security,
+        logging, and retention practices. An inference request is not, by itself,
+        a guarantee of zero retention or a prohibition on provider model training.
+        This policy does not promise that all external providers use identical
+        data-use terms. Contact us for information about the providers used for
+        the managed Cloud service; review the applicable provider terms when
+        using your own API key.</p>
+    </section>
+
+    <section id="purposes">
+      <h2>4. How information is used</h2>
+      <ul>
+        <li>Provide transcription, highlight selection, captions, previews, and exports.</li>
+        <li>Save projects and settings so you can return to an edit without unnecessarily
+          repeating completed processing.</li>
+        <li>Authenticate installations, enforce usage limits, maintain credit balances,
+          and settle or refund processing jobs.</li>
+        <li>Verify rewarded-ad completions, prevent duplicate credits, and detect fraud
+          or abuse.</li>
+        <li>Deliver and measure advertising, apply privacy choices, and support
+          advertising security and diagnostics.</li>
+        <li>Operate and protect the Service, investigate failures, respond to support
+          requests, and comply with applicable legal obligations.</li>
+      </ul>
+      <p>ClippyClip does not publish your selected media to a public feed as part of
+        its normal processing workflow. Exporting or sharing a clip is an action
+        you control.</p>
+    </section>
+
+    <section id="ads">
+      <h2>5. Advertising and rewarded credits</h2>
+      <p>ClippyClip uses <strong>Google AdMob</strong> to display advertising. Advertising
+        services may collect or receive information through their SDKs to deliver,
+        personalize where permitted, measure, secure, and improve ads.</p>
+      <p>Depending on your location and applicable requirements, you may be shown a
+        consent or privacy-choice form before ads are requested. Where available,
+        use the app's <strong>Ad privacy choices</strong> control to revisit these
+        choices. You can also use Android's advertising and privacy settings.
+        Non-personalized or limited ads may still involve processing for delivery,
+        fraud prevention, reporting, or contextual relevance; they do not necessarily
+        mean that no information is processed.</p>
+      <p>Rewarded ads are initiated through an explicit action, such as
+        <strong>“Watch ad · +20 credits.”</strong> You can choose not to watch one.
+        Without completing a rewarded ad, its associated reward is not granted.
+        Availability depends on the advertising service.</p>
+      <p>For production rewards, Google sends a signed server-side verification
+        callback. Verification may include an ad-unit identifier, reward details,
+        transaction identifier, timestamp, and a challenge value associated with
+        your installation. Our server validates the callback before crediting the
+        wallet. These records help prevent replayed or fraudulent rewards.</p>
+      <p>Relevant Google information:
+        <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
+        <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps and sites that use its services</a>.</p>
+    </section>
+
+    <section id="sharing">
+      <h2>6. Disclosures and service providers</h2>
+      <p>Information may be disclosed to the following categories of recipients
+        for the purposes described in this policy:</p>
+      <ul>
+        <li><strong>AI inference providers:</strong> audio, transcripts, timestamps,
+          instructions, and related request information needed for the selected
+          transcription or analysis operation.</li>
+        <li><strong>Hosting, network, security, and infrastructure providers:</strong>
+          information necessary to transmit, host, protect, and operate the Service,
+          including requests, IP addresses, and technical records.</li>
+        <li><strong>Advertising and consent providers:</strong> Google AdMob and
+          associated services for ads, consent management, measurement, and reward
+          verification.</li>
+        <li><strong>Support and communications providers:</strong> information you
+          submit when contacting us.</li>
+        <li><strong>Recipients you choose:</strong> applications, platforms, or people
+          you share an export or other information with.</li>
+        <li><strong>Legal or safety recipients:</strong> where disclosure is required
+          by law or reasonably necessary to protect rights, investigate abuse, or
+          respond to a lawful request.</li>
+      </ul>
+      <p>If the Service is transferred through a merger, acquisition, or similar
+        transaction, relevant information may transfer as part of that transaction,
+        subject to applicable law and appropriate notice.</p>
+      <p>We do not operate a marketplace for selling your selected videos or
+        transcripts. Advertising-related disclosures may nevertheless be treated
+        as “sale,” “sharing,” or targeted advertising under some regional laws;
+        applicable choices and rights are described below.</p>
+    </section>
+
+    <section id="permissions">
+      <h2>7. Device permissions and local access</h2>
+      <ul>
+        <li><strong>Selected media:</strong> Android's photo/video picker grants access
+          to media you select. The app may retain that media reference so a saved
+          project can be reopened.</li>
+        <li><strong>Legacy storage access:</strong> on supported older Android versions,
+          storage-write access may be requested to save exported clips to your gallery.</li>
+        <li><strong>Notifications:</strong> where enabled and permitted, notifications
+          show progress, completion, or errors.</li>
+        <li><strong>Foreground processing:</strong> background job functionality
+          supports user-initiated processing and provides a progress notification
+          and cancellation control.</li>
+        <li><strong>Network access:</strong> used for cloud processing, provider
+          requests, credit services, advertising, and related SDK functions.</li>
+        <li><strong>Advertising-related access:</strong> advertising SDKs may use
+          advertising identifiers or Android advertising APIs, subject to device
+          support, platform restrictions, and applicable choices.</li>
+      </ul>
+      <p>You can manage available permissions in Android Settings. Revoking media
+        access can prevent reopening or rendering an existing project. Disabling
+        notifications can limit notifications without necessarily disabling processing.</p>
+    </section>
+
+    <section id="retention">
+      <h2>8. Storage and retention</h2>
+      <p>Retention differs by data category. The following describes the current
+        application and managed-server design; temporary outages, pending jobs,
+        legal obligations, and scheduled-cleanup timing can affect actual deletion times.</p>
+      <div class="table-wrap" role="region" aria-label="Retention categories" tabindex="0">
+        <table>
+          <thead>
+            <tr><th scope="col">Data</th><th scope="col">Current retention approach</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Original videos and exported gallery copies</th>
+              <td>Remain in the storage location you control until you delete them.
+                Deleting a project does not delete the original video or separately
+                saved/shared copies.</td>
+            </tr>
+            <tr>
+              <th scope="row">Local projects, transcripts, settings, and cached files</th>
+              <td>May remain on the device while the app or project is in use.
+                Project deletion removes its database records and attempts to
+                remove app-managed clip outputs. Some caches and temporary files
+                can remain until replaced, cleaned, or app storage is cleared.</td>
+            </tr>
+            <tr>
+              <th scope="row">Managed-server working audio</th>
+              <td>The working audio file is deleted when a transcription job
+                finishes processing, including its normal failure-cleanup path.
+                Queued or interrupted work can retain audio while it is pending
+                or awaiting cleanup.</td>
+            </tr>
+            <tr>
+              <th scope="row">Resumable upload data</th>
+              <td>Upload sessions and stored parts have an expiry window of
+                approximately one hour, which may be refreshed during supported
+                resume activity. Expired sessions are removed by server cleanup.</td>
+            </tr>
+            <tr>
+              <th scope="row">Server transcript and completed job records</th>
+              <td>Completed transcripts are normally scheduled for removal after
+                approximately 10 minutes. Finished job rows are normally scheduled
+                for removal after approximately one hour. These are cleanup windows,
+                not guarantees of deletion at an exact second.</td>
+            </tr>
+            <tr>
+              <th scope="row">Analysis entitlements, cached results, and progress</th>
+              <td>May remain for up to approximately seven days to support
+                included analysis, retries, and caching. These records can include
+                generated text or excerpts; they have a separate retention window
+                from the short-lived transcription job.</td>
+            </tr>
+            <tr>
+              <th scope="row">Installation, IP, usage, wallet, reservation, and reward records</th>
+              <td>Are not covered by the short media/transcript expiry windows.
+                The current service does not apply a general automatic expiry to
+                all such ledger and anti-abuse records. They can remain to preserve
+                balances, prevent duplicate rewards, reconcile usage, and address
+                abuse or disputes. Contact us about access or deletion; some records
+                may need to be retained for lawful security or recordkeeping purposes.</td>
+            </tr>
+            <tr>
+              <th scope="row">Support communications and infrastructure records</th>
+              <td>May remain in support or infrastructure systems as needed to
+                handle the communication, operate and secure the Service, and
+                satisfy applicable obligations. Contact us for information about
+                a specific request or record.</td>
+            </tr>
+            <tr>
+              <th scope="row">External service-provider data</th>
+              <td>Is subject to the applicable service's own processing and retention
+                practices. Our server cleanup does not itself delete every copy,
+                log, or record held by an external provider.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Android backup or device-transfer features may include eligible local app
+        data depending on your device settings. The app excludes its credential
+        settings store from its configured backup rules, and its installation
+        credential is stored in Android's no-backup app area. Other project data
+        may be eligible for backup. Clearing app storage or uninstalling does not
+        necessarily remove an existing device backup, exported media, or server records.</p>
+    </section>
+
+    <section id="choices">
+      <h2>9. Your choices and deletion requests</h2>
+      <ul>
+        <li><strong>Media choice:</strong> select only the videos you want the app
+          to process. Do not start a cloud job if you do not want the corresponding
+          audio or text sent off-device.</li>
+        <li><strong>Processing settings:</strong> review available transcription and
+          analysis options in Settings before starting a job. The default is
+          managed Cloud processing; a different inference provider may still
+          receive the content if you select it.</li>
+        <li><strong>API keys:</strong> remove a saved optional provider key from
+          Settings. Revoke or rotate it with its issuer if you believe it was exposed.</li>
+        <li><strong>Local deletion:</strong> delete a project in the app, delete
+          exported media through your gallery/files application, or clear the
+          app's storage through Android Settings. These actions have different effects.</li>
+        <li><strong>Processing cancellation:</strong> use available cancellation
+          controls. Cancellation may not undo work already completed or recall a
+          request already received by a third-party service.</li>
+        <li><strong>Advertising:</strong> use available in-app privacy choices and
+          Android advertising controls. Their availability and effect depend on
+          region, device, platform, and applicable requirements.</li>
+        <li><strong>Server-side requests:</strong> email
+          <a href="mailto:a.codingorg@gmail.com?subject=ClippyClip%20privacy%20request">a.codingorg@gmail.com</a>
+          with “ClippyClip privacy request” in the subject. Describe the request
+          and, where available, relevant job details or approximate dates.</li>
+      </ul>
+      <p>We may ask for information reasonably necessary to verify that a request
+        relates to your installation or records. Do not email passwords, API keys,
+        or installation authentication tokens. Because there is no conventional
+        sign-in account, locating pseudonymous records can be difficult, especially
+        after app data is cleared or the installation credential is lost.</p>
+      <p>Deleting an installation's server-side records may remove its credit balance
+        or prevent recovery of related jobs. Some records may need to be retained,
+        restricted, or de-identified instead of erased, where applicable law allows
+        or requires that. We will explain relevant limitations when responding.</p>
+    </section>
+
+    <section id="security">
+      <h2>10. Security</h2>
+      <p>The Service uses measures designed to protect information, including HTTPS
+        connections for configured production endpoints, app-private storage,
+        protected local credential handling, installation authentication, and
+        server-side reward verification.</p>
+      <p>No internet transmission, device, storage system, or security measure is
+        completely secure. Protect your device and provider credentials, and
+        contact us if you believe information handled through the Service has
+        been accessed without authorization.</p>
+    </section>
+
+    <section id="international">
+      <h2>11. International processing</h2>
+      <p>Clippy Cloud, AI inference services, advertising services, infrastructure,
+        and support systems may process information in countries other than the
+        country where you live. Those countries may have different privacy laws.</p>
+      <p>Where applicable law requires a particular transfer mechanism or safeguard,
+        the relevant processing must be supported by that mechanism or safeguard.
+        Contact us for information about the locations and arrangements applicable
+        to your use of the managed Service. Your own provider account may have
+        separate processing-location and transfer terms.</p>
+    </section>
+
+    <section id="rights">
+      <h2>12. Regional rights and legal grounds</h2>
+      <p>Depending on where you live and which laws apply, you may have rights to
+        request access, correction, deletion, a copy or portability of certain
+        information, restriction of processing, or to object to certain processing.
+        You may also have rights concerning targeted advertising, “sale” or
+        “sharing” as defined by local law, or withdrawal of consent.</p>
+      <p>Where consent is the legal basis, you may withdraw it through an available
+        control or by contacting us. Withdrawal does not make earlier lawful
+        processing unlawful and does not automatically erase records retained on
+        another applicable legal basis.</p>
+      <p>Where a legal basis is required, the relevant basis depends on the operation:
+        providing a service you request, consent where required, legitimate interests
+        such as service security and fraud prevention subject to applicable balancing
+        requirements, or compliance with legal obligations. Accepting or reading this
+        policy is not a substitute for any separate consent required by law.</p>
+      <p>Contact <a href="mailto:a.codingorg@gmail.com">a.codingorg@gmail.com</a> to
+        exercise an applicable right. We will handle requests in accordance with
+        applicable law, including verification requirements and available exceptions.
+        Where applicable, you can ask us to review a refused request and may complain
+        to your local data-protection authority. We will not unlawfully discriminate
+        against you for exercising a privacy right.</p>
+    </section>
+
+    <section id="children">
+      <h2>13. Children and other people's information</h2>
+      <p>The Service is a general-purpose video-editing tool, not a service designed
+        specifically for young children. If you are below the minimum age required
+        to use a relevant online or inference service in your region, do not use
+        that service without a legally valid arrangement with your parent or guardian.</p>
+      <p>We do not knowingly seek personal information from children under 13, or
+        under another applicable age threshold where the law requires additional
+        protections. A parent or guardian who believes a child has submitted
+        information inappropriately can contact us so we can investigate and take
+        appropriate action.</p>
+      <p>Your videos may contain other people's faces, voices, or personal information.
+        Ensure you have the necessary permissions or other lawful basis to process
+        and share that content. Do not submit material that infringes privacy,
+        confidentiality, intellectual-property rights, or applicable law.</p>
+    </section>
+
+    <section id="changes">
+      <h2>14. Changes and contact</h2>
+      <p>We may update this policy when the Service or its processing practices change.
+        The updated version will show a revised “Last updated” date. Where required,
+        material changes will be brought to your attention and any necessary consent
+        will be obtained before the affected processing begins.</p>
+      <p>For questions, complaints, provider information, or privacy requests, contact:</p>
+      <address>
+        <strong>A-coding</strong><br>
+        ClippyClip privacy contact<br>
+        <a href="mailto:a.codingorg@gmail.com">a.codingorg@gmail.com</a>
+      </address>
+    </section>
+
+    <footer>
+      <p class="muted">ClippyClip · Privacy Policy · A-coding</p>
+      <p><a href="#policy">Back to top</a></p>
+    </footer>
+  </main>
+</body>
+</html>
