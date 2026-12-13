@@ -1,1 +1,2 @@
 google.com, pub-8478519247365273, DIRECT, f08c47fec0942fa0
+vungle.com, 6b1e960c534cefa69b8e8b57, DIRECT, c107d686becd2d77
