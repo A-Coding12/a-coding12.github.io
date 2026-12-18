@@ -74,7 +74,7 @@
       <p class="brand">CLIPPYCLIP · A-CODING</p>
       <h1>Privacy Policy</h1>
       <p class="meta">Effective date: <time datetime="2026-11-29">29 November 2026</time><br>
-        Last updated: <time datetime="2026-11-29">29 November 2026</time></p>
+        Last updated: <time datetime="2026-12-18">18 December 2026</time></p>
       <p>This Privacy Policy explains how <strong>A-coding</strong> (“we,” “us,” or “our”)
         handles information when you use the ClippyClip Android application and its
         related Clippy Cloud processing and credit services (together, the “Service”).</p>
@@ -89,7 +89,7 @@
         <li><strong>The Service is not entirely offline.</strong> Cloud processing is the
           default: extracted audio is uploaded for transcription, and transcript text,
           timestamps, and editing instructions are processed by external AI inference services.</li>
-        <li>The app uses Google AdMob and Liftoff (Vungle). Advertising services may
+        <li>The app uses Unity LevelPlay (Unity Ads) for advertising. Advertising services may
           process identifiers, IP addresses, device information, and ad interactions.</li>
         <li>Local projects and server-side wallet records have different retention rules.
           Deleting a project or uninstalling the app does not automatically erase every server record.</li>
@@ -264,10 +264,11 @@
 
     <section id="ads">
       <h2>5. Advertising and rewarded credits</h2>
-      <p>ClippyClip uses <strong>Google AdMob</strong> and <strong>Liftoff (Vungle)</strong>
-        to display advertising. Advertising
-        services may collect or receive information through their SDKs to deliver,
-        personalize where permitted, measure, secure, and improve ads.</p>
+      <p>ClippyClip uses <strong>Unity LevelPlay (Unity Ads)</strong> to display advertising.
+        LevelPlay is Unity's ad mediation platform and may serve ads from Unity Ads and
+        third-party ad networks. These advertising services may collect or receive
+        information through their SDKs to deliver, personalize where permitted, measure,
+        secure, and improve ads.</p>
       <p>Depending on your location and applicable requirements, you may be shown a
         consent or privacy-choice form before ads are requested. Where available,
         use the app's <strong>Ad privacy choices</strong> control to revisit these
@@ -279,15 +280,14 @@
         <strong>“Watch ad · +20 credits.”</strong> You can choose not to watch one.
         Without completing a rewarded ad, its associated reward is not granted.
         Availability depends on the advertising service.</p>
-      <p>For production rewards, Google sends a signed server-side verification
-        callback. Verification may include an ad-unit identifier, reward details,
-        transaction identifier, timestamp, and a challenge value associated with
-        your installation. Our server validates the callback before crediting the
-        wallet. These records help prevent replayed or fraudulent rewards.</p>
-      <p>Relevant Google information:
-        <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
-        <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps and sites that use its services</a>.
-        Liftoff information: <a href="https://vungle.com/privacy/">Vungle (Liftoff) privacy policy</a>.</p>
+      <p>For production rewards, Unity LevelPlay sends a signed server-to-server verification
+        callback. Verification may include a user identifier, reward details, an event
+        identifier, a timestamp, and a one-time challenge value associated with your
+        installation. Our server validates the callback before crediting the wallet.
+        These records help prevent replayed or fraudulent rewards.</p>
+      <p>Relevant Unity information:
+        <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a> and
+        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">how Unity Ads uses information from apps and games</a>.</p>
     </section>
 
     <section id="sharing">
@@ -301,9 +301,9 @@
         <li><strong>Hosting, network, security, and infrastructure providers:</strong>
           information necessary to transmit, host, protect, and operate the Service,
           including requests, IP addresses, and technical records.</li>
-        <li><strong>Advertising and consent providers:</strong> Google AdMob and
-          Liftoff (Vungle), and their associated services, for ads, consent
-          management, measurement, and reward verification.</li>
+        <li><strong>Advertising and consent providers:</strong> Unity LevelPlay (Unity Ads)
+          and its mediated ad networks and associated services, for ads, consent management
+          where applicable, measurement, and reward verification.</li>
         <li><strong>Support and communications providers:</strong> information you
           submit when contacting us.</li>
         <li><strong>Recipients you choose:</strong> applications, platforms, or people
